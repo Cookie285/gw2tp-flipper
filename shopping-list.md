@@ -1,23 +1,23 @@
 # Einkaufsliste – 2026-11-30
 
-Erstellt: 2026-11-30 06:48 UTC · Budget: 200g 0s 0c
+Erstellt: 2026-11-30 12:18 UTC · Budget: 200g 0s 0c
 
 > Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (346 Snapshots, 924 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
 
 | # | Risiko | Item | Chatcode | Kaufgebot | Stück | Verkaufspreis | Netto/Stück | ROI | Einsatz | Erw. Gewinn | Vol./Tag | Trend |
 |---:|:---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 🟡 mittel | Masterwork Rift Motivation | `[&AgEMiAEA]` | 1g 36s 34c | 6 | 1g 98s 68c | 32s 54c | 23.9 % | 8g 18s 4c | 1g 95s 24c | 154 | → +0.1 %/Tag |
-| 2 | 🟡 mittel | Bowl of Sweet and Spicy Butternut Squash Soup | `[&AgFhogAA]` | 30s 91c | 41 | 40s 24c | 3s 30c | 10.7 % | 12g 67s 31c | 1g 35s 30c | 1031 | ↘ -0.4 %/Tag |
-| 3 | 🟡 mittel | Jorbreaker | `[&AgE4qQAA]` | 4g 32s 29c | 3 | 5g 88s 97c | 68s 33c | 15.8 % | 12g 96s 87c | 2g 4s 99c | 75 | ↘ -0.6 %/Tag |
-| 4 | 🟢 gering | Writ of Masterful Strength | `[&AgHnHQEA]` | 1g 11s 23c | 6 | 1g 53s 27c | 19s 5c | 17.1 % | 6g 67s 38c | 1g 14s 30c | 162 | ↗ +0.5 %/Tag |
-| 5 | 🔴 erhöht | Gossamer Patch | `[&AgFGKwEA]` | 18s 81c | 36 | 26s 10c | 3s 37c | 17.9 % | 6g 77s 16c | 1g 21s 32c | 911 | ↘ -1.1 %/Tag |
-| 6 | 🟡 mittel | Potion of Sons of Svanir Slaying | `[&AgGGIgAA]` | 3s 70c | 18 | 11s 29c | 5s 90c | 159.5 % | 66s 60c | 1g 6s 20c | 468 | ↘ -0.9 %/Tag |
-| 7 | 🟢 gering | Superior Sigil of Mischief | `[&AgFUCwEA]` | 2g 95s 67c | 2 | 4g 0s 60c | 44s 84c | 15.2 % | 5g 91s 34c | 89s 68c | 61 | ↗ +0.6 %/Tag |
-| 8 | 🟢 gering | Empty Keg | `[&AgEgGgEA]` | 1g 22s 38c | 2 | 1g 75s 98c | 27s 20c | 22.2 % | 2g 44s 76c | 54s 40c | 50 | ↗ +0.2 %/Tag |
-| 9 | 🟡 mittel | Dragon\'s Revelry Starcake | `[&AgEeqgAA]` | 46s 26c | 5 | 66s 44c | 10s 22c | 22.1 % | 2g 31s 30c | 51s 10c | 148 | ↘ -0.6 %/Tag |
-| 10 | 🟡 mittel | Super Loot Bag | `[&AgG+fgEA]` | 95s 32c | 3 | 1g 23s 99c | 10s 7c | 10.6 % | 2g 85s 96c | 30s 21c | 94 | ↘ -0.3 %/Tag |
+| 1 | 🟡 mittel | Cut of Quality Red Meat | `[&AgFnZgEA]` | 13s 49c | 80 | 19s 5c | 2s 70c | 20.0 % | 10g 79s 20c | 2g 16s 0c | 2003 | ↘ -0.4 %/Tag |
+| 2 | 🟡 mittel | Masterwork Rift Motivation | `[&AgEMiAEA]` | 1g 37s 36c | 6 | 1g 98s 67c | 31s 51c | 22.9 % | 8g 24s 16c | 1g 89s 6c | 152 | → +0.1 %/Tag |
+| 3 | 🟡 mittel | Jorbreaker | `[&AgE4qQAA]` | 4g 34s 30c | 3 | 5g 99s 89c | 75s 61c | 17.4 % | 13g 2s 90c | 2g 26s 83c | 81 | ↘ -0.6 %/Tag |
+| 4 | 🟢 gering | Writ of Masterful Strength | `[&AgHnHQEA]` | 1g 11s 23c | 7 | 1g 52s 14c | 18s 9c | 16.3 % | 7g 78s 61c | 1g 26s 63c | 177 | ↗ +0.5 %/Tag |
+| 5 | 🟡 mittel | Karka Shell | `[&AgEJlAAA]` | 7s 53c | 101 | 10s 35c | 1s 26c | 16.7 % | 7g 60s 53c | 1g 27s 26c | 2534 | ↘ -0.7 %/Tag |
+| 6 | 🔴 erhöht | Gossamer Patch | `[&AgFGKwEA]` | 18s 58c | 36 | 25s 98c | 3s 50c | 18.8 % | 6g 68s 88c | 1g 26s 0c | 909 | ↘ -1.1 %/Tag |
+| 7 | 🟡 mittel | Potion of Sons of Svanir Slaying | `[&AgGGIgAA]` | 3s 70c | 18 | 11s 29c | 5s 90c | 159.5 % | 66s 60c | 1g 6s 20c | 468 | ↘ -0.9 %/Tag |
+| 8 | 🟢 gering | Superior Sigil of Mischief | `[&AgFUCwEA]` | 2g 95s 66c | 2 | 4g 0s 58c | 44s 83c | 15.2 % | 5g 91s 32c | 89s 66c | 60 | ↗ +0.2 %/Tag |
+| 9 | 🟢 gering | Empty Keg | `[&AgEgGgEA]` | 1g 22s 39c | 2 | 1g 75s 98c | 27s 19c | 22.2 % | 2g 44s 78c | 54s 38c | 50 | ↗ +0.5 %/Tag |
+| 10 | 🟡 mittel | Dragon\'s Revelry Starcake | `[&AgEeqgAA]` | 46s 26c | 5 | 66s 45c | 10s 22c | 22.1 % | 2g 31s 30c | 51s 10c | 145 | ↘ -0.6 %/Tag |
 
-**Summe:** Einsatz 61g 46s 72c · erwarteter Gewinn 11g 2s 74c (nach 15 % Gebühren)
+**Summe:** Einsatz 65g 48s 28c · erwarteter Gewinn 13g 13s 12c (nach 15 % Gebühren)
 
 <details><summary>Lauf-Statistik</summary>
 
