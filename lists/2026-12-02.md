@@ -1,31 +1,29 @@
 # Einkaufsliste – 2026-12-02
 
-Erstellt: 2026-12-02 08:22 UTC · Budget: 200g 0s 0c
+Erstellt: 2026-12-02 13:52 UTC · Budget: 200g 0s 0c
 
-> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (346 Snapshots, 928 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
+> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (346 Snapshots, 926 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
 
 | # | Risiko | Item | Chatcode | Kaufgebot | Stück | Verkaufspreis | Netto/Stück | ROI | Einsatz | Erw. Gewinn | Vol./Tag | Trend |
 |---:|:---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 🟢 gering | Jorbreaker | `[&AgE4qQAA]` | 4g 34s 53c | 4 | 5g 99s 93c | 75s 41c | 17.4 % | 17g 38s 12c | 3g 1s 64c | 102 | ↗ +0.4 %/Tag |
-| 2 | 🟡 mittel | Badge of Tribute | `[&AgExFwEA]` | 13s 89c | 33 | 23s 53c | 6s 11c | 44.0 % | 4g 58s 37c | 2g 1s 63c | 831 | ↗ +0.5 %/Tag |
-| 3 | 🟡 mittel | \+9 Agony Infusion | `[&AgEYwQAA]` | 3g 30s 75c | 6 | 4g 33s 97c | 38s 12c | 11.5 % | 19g 84s 50c | 2g 28s 72c | 363 | ↗ +0.2 %/Tag |
-| 4 | 🟡 mittel | Onyx Lodestone | `[&AgH2XgAA]` | 51s 66c | 31 | 67s 57c | 5s 77c | 11.2 % | 16g 1s 46c | 1g 78s 87c | 797 | ↗ +1.0 %/Tag |
-| 5 | 🟡 mittel | Shard of Glory | `[&AgGkFAEA]` | 3s 33c | 250 | 4s 52c | 51c | 15.3 % | 8g 32s 50c | 1g 27s 50c | 19381 | ↗ +0.2 %/Tag |
-| 6 | 🟡 mittel | Masterwork Rift Motivation | `[&AgEMiAEA]` | 1g 42s 68c | 7 | 1g 98s 69c | 26s 21c | 18.4 % | 9g 98s 76c | 1g 83s 47c | 193 | ↗ +1.2 %/Tag |
-| 7 | 🟡 mittel | Mystic Mote | `[&AgEtXAEA]` | 1g 20s 2c | 11 | 1g 57s 65c | 13s 98c | 11.6 % | 13g 20s 22c | 1g 53s 78c | 294 | ↘ -0.5 %/Tag |
-| 8 | 🟡 mittel | Elonian Leather Square | `[&AgGTtgAA]` | 1g 1s 95c | 11 | 1g 34s 62c | 12s 48c | 12.2 % | 11g 21s 45c | 1g 37s 28c | 291 | ↘ -0.3 %/Tag |
-| 9 | 🟡 mittel | Vial of Blood | `[&AgHkXgAA]` | 1s 85c | 250 | 2s 70c | 44c | 23.8 % | 4g 62s 50c | 1g 10s 0c | 6472 | ↘ -0.9 %/Tag |
-| 10 | 🟢 gering | Superior Sigil of Mischief | `[&AgFUCwEA]` | 2g 96s 24c | 2 | 4g 19s 97c | 60s 73c | 20.5 % | 5g 92s 48c | 1g 21s 46c | 52 | ↗ +0.3 %/Tag |
+| 1 | 🟢 gering | Jorbreaker | `[&AgE4qQAA]` | 4g 34s 54c | 4 | 5g 99s 93c | 75s 40c | 17.4 % | 17g 38s 16c | 3g 1s 60c | 101 | ↗ +0.4 %/Tag |
+| 2 | 🟢 gering | Badge of Tribute | `[&AgExFwEA]` | 13s 94c | 33 | 23s 52c | 6s 5c | 43.4 % | 4g 60s 2c | 1g 99s 65c | 837 | ↗ +0.5 %/Tag |
+| 3 | 🟡 mittel | Masterwork Rift Motivation | `[&AgEMiAEA]` | 1g 46s 71c | 8 | 1g 99s 89c | 23s 20c | 15.8 % | 11g 73s 68c | 1g 85s 60c | 205 | ↗ +1.2 %/Tag |
+| 4 | 🟡 mittel | Mystic Mote | `[&AgEtXAEA]` | 1g 20s 4c | 13 | 1g 57s 53c | 13s 86c | 11.5 % | 15g 60s 52c | 1g 80s 18c | 333 | ↘ -0.5 %/Tag |
+| 5 | 🟡 mittel | Elonian Leather Square | `[&AgGTtgAA]` | 1g 1s 98c | 11 | 1g 34s 61c | 12s 44c | 12.2 % | 11g 21s 78c | 1g 36s 84c | 292 | ↘ -0.3 %/Tag |
+| 6 | 🔴 erhöht | Potion of Sons of Svanir Slaying | `[&AgGGIgAA]` | 3s 76c | 22 | 12s 74c | 7s 7c | 188.0 % | 82s 72c | 1g 55s 54c | 557 | ↘ -1.5 %/Tag |
+| 7 | 🟢 gering | Dragon\'s Revelry Starcake | `[&AgEeqgAA]` | 46s 43c | 3 | 66s 42c | 10s 3c | 21.6 % | 1g 39s 29c | 30s 9c | 89 | → +0.0 %/Tag |
+| 8 | 🟡 mittel | Carbonized Mithrillium Ingot | `[&AgFKOwEA]` | 1g 26s 34c | 2 | 1g 64s 47c | 13s 46c | 10.7 % | 2g 52s 68c | 26s 92c | 55 | → +0.0 %/Tag |
 
-**Summe:** Einsatz 111g 10s 36c · erwarteter Gewinn 17g 44s 35c (nach 15 % Gebühren)
+**Summe:** Einsatz 65g 28s 85c · erwarteter Gewinn 12g 16s 42c (nach 15 % Gebühren)
 
 <details><summary>Lauf-Statistik</summary>
 
 - Modus: Historie
-- Universum (stündlich gespeichert): 809 Items
-- Snapshots im Fenster: 346, Items mit Historie: 928
+- Universum (stündlich gespeichert): 808 Items
+- Snapshots im Fenster: 346, Items mit Historie: 926
 - Preise geladen: 28009 (verworfen: 0)
-- Kandidaten im Pool (nach Markt- und Historienfiltern): 111
+- Kandidaten im Pool (nach Markt- und Historienfiltern): 108
 - Item-Datensätze verworfen: 0
 - Fehlgeschlagene API-Blöcke: 0
 
