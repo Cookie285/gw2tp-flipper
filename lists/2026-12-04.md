@@ -1,26 +1,27 @@
 # Einkaufsliste – 2026-12-04
 
-Erstellt: 2026-12-04 09:54 UTC · Budget: 200g 0s 0c
+Erstellt: 2026-12-04 15:24 UTC · Budget: 200g 0s 0c
 
-> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (345 Snapshots, 920 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
+> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (346 Snapshots, 918 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
 
 | # | Risiko | Item | Chatcode | Kaufgebot | Stück | Verkaufspreis | Netto/Stück | ROI | Einsatz | Erw. Gewinn | Vol./Tag | Trend |
 |---:|:---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 🟢 gering | Jorbreaker | `[&AgE4qQAA]` | 4g 34s 76c | 3 | 5g 99s 93c | 75s 18c | 17.3 % | 13g 4s 28c | 2g 25s 54c | 80 | ↗ +0.6 %/Tag |
-| 2 | 🟢 gering | Masterwork Rift Motivation | `[&AgEMiAEA]` | 1g 47s 0c | 8 | 1g 99s 96c | 22s 96c | 15.6 % | 11g 76s 0c | 1g 83s 68c | 213 | ↗ +1.0 %/Tag |
-| 3 | 🟡 mittel | Bowl of Sweet and Spicy Butternut Squash Soup | `[&AgFhogAA]` | 29s 73c | 36 | 39s 84c | 4s 14c | 13.9 % | 10g 70s 28c | 1g 49s 4c | 910 | → +0.0 %/Tag |
-| 4 | 🟡 mittel | Elonian Leather Square | `[&AgGTtgAA]` | 1g 2s 37c | 11 | 1g 34s 66c | 12s 9c | 11.8 % | 11g 26s 7c | 1g 32s 99c | 298 | → +0.2 %/Tag |
-| 5 | 🟢 gering | Superior Sigil of Mischief | `[&AgFUCwEA]` | 2g 96s 68c | 2 | 4g 18s 99c | 59s 46c | 20.0 % | 5g 93s 36c | 1g 18s 92c | 58 | ↗ +0.4 %/Tag |
-| 6 | 🟡 mittel | Lunar New Year Firework | `[&AgERDAEA]` | 12s 39c | 6 | 33s 31c | 15s 92c | 128.5 % | 74s 34c | 95s 52c | 168 | ↗ +1.5 %/Tag |
-| 7 | 🟡 mittel | Mini Blue Cuckoo Hatchling | `[&AgEolQEA]` | 2g 0s 18c | 3 | 2g 59s 90c | 20s 73c | 10.4 % | 6g 0s 54c | 62s 19c | 81 | ↗ +0.9 %/Tag |
+| 1 | 🟢 gering | Masterwork Rift Motivation | `[&AgEMiAEA]` | 1g 47s 4c | 9 | 1g 99s 82c | 22s 81c | 15.5 % | 13g 23s 36c | 2g 5s 29c | 247 | ↗ +0.9 %/Tag |
+| 2 | 🟢 gering | Jorbreaker | `[&AgE4qQAA]` | 4g 34s 81c | 3 | 5g 99s 87c | 75s 8c | 17.3 % | 13g 4s 43c | 2g 25s 24c | 79 | ↗ +0.6 %/Tag |
+| 3 | 🔴 erhöht | Mursaat Runestone | `[&AgG3kwEA]` | 28s 31c | 50 | 39s 64c | 5s 39c | 19.0 % | 14g 15s 50c | 2g 69s 50c | 1271 | ↘ -1.4 %/Tag |
+| 4 | 🟡 mittel | Elonian Leather Square | `[&AgGTtgAA]` | 1g 2s 47c | 13 | 1g 34s 65c | 11s 98c | 11.7 % | 13g 32s 11c | 1g 55s 74c | 328 | → +0.0 %/Tag |
+| 5 | 🟡 mittel | Bowl of Sweet and Spicy Butternut Squash Soup | `[&AgFhogAA]` | 29s 86c | 36 | 39s 83c | 4s 0c | 13.4 % | 10g 74s 96c | 1g 44s 0c | 917 | → +0.0 %/Tag |
+| 6 | 🟡 mittel | Mithril Setting | `[&AgEOMgAA]` | 1s 96c | 34 | 6s 77c | 3s 79c | 193.4 % | 66s 64c | 1g 28s 86c | 864 | ↗ +4.3 %/Tag |
+| 7 | 🟢 gering | Superior Sigil of Mischief | `[&AgFUCwEA]` | 2g 96s 77c | 2 | 4g 18s 75c | 59s 16c | 19.9 % | 5g 93s 54c | 1g 18s 32c | 58 | ↗ +0.3 %/Tag |
+| 8 | 🟡 mittel | Lunar New Year Firework | `[&AgERDAEA]` | 12s 41c | 6 | 33s 31c | 15s 90c | 128.1 % | 74s 46c | 95s 40c | 167 | ↗ +1.5 %/Tag |
 
-**Summe:** Einsatz 59g 44s 87c · erwarteter Gewinn 9g 67s 88c (nach 15 % Gebühren)
+**Summe:** Einsatz 71g 85s 0c · erwarteter Gewinn 13g 42s 35c (nach 15 % Gebühren)
 
 <details><summary>Lauf-Statistik</summary>
 
 - Modus: Historie
 - Universum (stündlich gespeichert): 811 Items
-- Snapshots im Fenster: 345, Items mit Historie: 920
+- Snapshots im Fenster: 346, Items mit Historie: 918
 - Preise geladen: 28009 (verworfen: 0)
 - Kandidaten im Pool (nach Markt- und Historienfiltern): 106
 - Item-Datensätze verworfen: 0
