@@ -9,7 +9,10 @@ fees:
 
 filters:
   min_roi: 0.10             # ROI ≥ 10 %
-  max_roi: 2.0              # > 200 % ist meist ein Ausreißer/manipuliertes Orderbuch
+  # Phase 5 (07.12.): 2.0 → 1.0. Positionen mit ROI ≥ 100 % (Lunar New Year Firework, Potion of
+  # Sons of Svanir) hielten zwar den Preis, aber nur ~4 % des geschätzten Volumens wurde
+  # gehandelt – Gebote würden kaum gefüllt. Illiquide Ausreißer statt echter Flips.
+  max_roi: 1.0
   min_profit_per_unit_copper: 1000      # ≥ 10 s pro Stück …
   min_profit_per_position_copper: 10000 # … oder ≥ 1 g pro Position
   min_buy_price_copper: 100 # Kaufpreis ≥ 1 s

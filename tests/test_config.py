@@ -82,3 +82,10 @@ def test_phase5_risk_calibration_in_repo_config():
     assert r.red_below_roi == cfg.filters.min_roi == 0.10
     # Grün muss mit der Positionsgröße erreichbar sein: Volumen/Stück ≥ 1/max_volume_share
     assert r.green_min_volume_multiple <= 1 / cfg.sizing.max_volume_share
+
+
+def test_phase5_max_roi_in_repo_config():
+    # 07.12.: Positionen mit ROI ≥ 100 % waren illiquide Ausreißer (Volumen ~4 % der Schätzung).
+    cfg = config.load(ROOT / "config.yaml")
+    assert cfg.filters.max_roi == 1.0
+    assert cfg.filters.min_roi < cfg.filters.max_roi
