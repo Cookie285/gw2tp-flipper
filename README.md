@@ -78,6 +78,7 @@ Nach ein bis zwei Wochen Daten liest du die Tabellen so:
 | 07.11.2026 | `sizing.max_volume_share` 0.05 → 0.04 | beobachtetes Volumen im Median nur 59 % der Schätzung; 0.03 entspräche genau 5 % des echten Umsatzes, 0.04 ist ein bewusster Mittelweg für mehr Kapitaleinsatz |
 | 14.11.2026 | Ampel Grün: `green_min_volume_multiple` 40 → 20, `green_max_cv` 0.04 → 0.05, `green_min_roi` 0.20 → 0.15, neu `green_min_trend` −0.005 (vorher Trend ≥ 0) | Grün kam in 80 Positionen nie vor (40 × Volumen ist bei 4 % Anteil unerreichbar). Mit den neuen Regeln wären 14 von 65 grün gewesen: alle profitabel, Median +25 %, Preis immer gehalten (übrige: 96 %, +15 %, 82 %) |
 | 14.11.2026 | Ampel Rot: `red_below_roi` 0.12 → 0.10 | ROI 10–12 %: 9 von 9 profitabel, Preis immer gehalten |
+| 07.12.2026 | `filters.max_roi` 2.0 → 1.0 | ROI ≥ 100 % (8 Positionen, 2 Items): Preis hielt, aber beobachtetes Volumen nur 4 % der Schätzung – Gebote würden kaum gefüllt. 31 Historien-Listen, 280 Positionen, 52 verschiedene Items |
 
 Grundlage am 07.11. war die erste Liste im Historien-Modus (10 Positionen), am 14.11. waren es
 8 Listen mit 77 auswertbaren Positionen (viele Items kommen mehrfach vor). Bestätigt hat sich am
