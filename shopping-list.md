@@ -1,30 +1,31 @@
 # Einkaufsliste – 2026-12-14
 
-Erstellt: 2026-12-14 15:23 UTC · Budget: 200g 0s 0c
+Erstellt: 2026-12-14 20:53 UTC · Budget: 200g 0s 0c
 
-> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (340 Snapshots, 928 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
+> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (345 Snapshots, 930 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
 
 | # | Risiko | Item | Chatcode | Kaufgebot | Stück | Verkaufspreis | Netto/Stück | ROI | Einsatz | Erw. Gewinn | Vol./Tag | Trend |
 |---:|:---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 🟡 mittel | Mystic Aspect | `[&AgERXAEA]` | 1g 66s 86c | 11 | 2g 20s 73c | 20s 76c | 12.4 % | 18g 35s 46c | 2g 28s 36c | 480 | ↗ +1.5 %/Tag |
-| 2 | 🟡 mittel | Bowl of Prickly Pear Sorbet | `[&AgHrAwEA]` | 75s 75c | 18 | 1g 2s 96c | 11s 76c | 15.5 % | 13g 63s 50c | 2g 11s 68c | 456 | ↘ -0.7 %/Tag |
-| 3 | 🟢 gering | Masterwork Rift Motivation | `[&AgEMiAEA]` | 1g 54s 30c | 5 | 2g 16s 67c | 29s 87c | 19.4 % | 7g 71s 50c | 1g 49s 35c | 138 | ↗ +2.4 %/Tag |
-| 4 | 🟡 mittel | Piece of Mother\-of\-Pearl | `[&AgGdFQEA]` | 26s 19c | 23 | 38s 30c | 6s 36c | 24.3 % | 6g 2s 37c | 1g 46s 28c | 575 | ↗ +0.8 %/Tag |
-| 5 | 🟡 mittel | Soldier\'s Intricate Gossamer Insignia | `[&AgF4tgAA]` | 44s 87c | 10 | 68s 12c | 13s 3c | 29.0 % | 4g 48s 70c | 1g 30s 30c | 269 | ↗ +1.7 %/Tag |
-| 6 | 🟡 mittel | Magi\'s Intricate Gossamer Insignia | `[&AgF3tgAA]` | 44s 0c | 9 | 64s 39c | 10s 73c | 24.4 % | 3g 96s 0c | 96s 57c | 227 | → -0.1 %/Tag |
-| 7 | 🟡 mittel | Four Winds Prize Bag | `[&AgEagQEA]` | 48s 84c | 4 | 69s 27c | 10s 4c | 20.6 % | 1g 95s 36c | 40s 16c | 116 | → +0.0 %/Tag |
-| 8 | 🟡 mittel | Tyria\'s Best Nougat Center | `[&AgGmvgAA]` | 36s 3c | 2 | 63s 56c | 17s 99c | 49.9 % | 72s 6c | 35s 98c | 52 | → -0.1 %/Tag |
-| 9 | 🟢 gering | Super Loot Bag | `[&AgG+fgEA]` | 88s 40c | 2 | 1g 19s 97c | 13s 57c | 15.4 % | 1g 76s 80c | 27s 14c | 52 | → -0.1 %/Tag |
+| 1 | 🟡 mittel | Mystic Aspect | `[&AgERXAEA]` | 1g 67s 0c | 11 | 2g 19s 61c | 19s 67c | 11.8 % | 18g 37s 0c | 2g 16s 37c | 505 | ↗ +1.5 %/Tag |
+| 2 | 🟡 mittel | Jorbreaker | `[&AgE4qQAA]` | 4g 40s 17c | 3 | 6g 2s 98c | 72s 36c | 16.4 % | 13g 20s 51c | 2g 17s 8c | 84 | ↘ -0.5 %/Tag |
+| 3 | 🟡 mittel | Piece of Mother\-of\-Pearl | `[&AgGdFQEA]` | 26s 53c | 22 | 38s 40c | 6s 11c | 23.0 % | 5g 83s 66c | 1g 34s 42c | 560 | ↗ +0.9 %/Tag |
+| 4 | 🟡 mittel | Masterwork Rift Motivation | `[&AgEMiAEA]` | 1g 60s 33c | 5 | 2g 16s 68c | 23s 85c | 14.9 % | 8g 1s 65c | 1g 19s 25c | 138 | ↗ +2.4 %/Tag |
+| 5 | 🟡 mittel | Bowl of Prickly Pear Sorbet | `[&AgHrAwEA]` | 75s 74c | 18 | 99s 99c | 9s 25c | 12.2 % | 13g 63s 32c | 1g 66s 50c | 456 | ↘ -0.7 %/Tag |
+| 6 | 🟡 mittel | Badge of Tribute | `[&AgExFwEA]` | 20s 62c | 25 | 29s 37c | 4s 34c | 21.0 % | 5g 15s 50c | 1g 8s 50c | 625 | → -0.1 %/Tag |
+| 7 | 🔴 erhöht | Mini Blue Cuckoo Hatchling | `[&AgEolQEA]` | 3g 0s 54c | 3 | 3g 91s 93c | 32s 60c | 10.8 % | 9g 1s 62c | 97s 80c | 86 | ↘ -1.3 %/Tag |
+| 8 | 🟡 mittel | Tyria\'s Best Nougat Center | `[&AgGmvgAA]` | 33s 35c | 2 | 63s 55c | 20s 66c | 61.9 % | 66s 70c | 41s 32c | 56 | → -0.1 %/Tag |
+| 9 | 🟡 mittel | Four Winds Prize Bag | `[&AgEagQEA]` | 48s 85c | 3 | 69s 27c | 10s 3c | 20.5 % | 1g 46s 55c | 30s 9c | 96 | → +0.0 %/Tag |
+| 10 | 🟢 gering | Super Loot Bag | `[&AgG+fgEA]` | 88s 41c | 2 | 1g 19s 90c | 13s 50c | 15.3 % | 1g 76s 82c | 27s 0c | 51 | ↘ -0.3 %/Tag |
 
-**Summe:** Einsatz 58g 61s 75c · erwarteter Gewinn 10g 65s 82c (nach 15 % Gebühren)
+**Summe:** Einsatz 77g 13s 33c · erwarteter Gewinn 11g 58s 33c (nach 15 % Gebühren)
 
 <details><summary>Lauf-Statistik</summary>
 
 - Modus: Historie
-- Universum (stündlich gespeichert): 807 Items
-- Snapshots im Fenster: 340, Items mit Historie: 928
+- Universum (stündlich gespeichert): 808 Items
+- Snapshots im Fenster: 345, Items mit Historie: 930
 - Preise geladen: 28029 (verworfen: 0)
-- Kandidaten im Pool (nach Markt- und Historienfiltern): 106
+- Kandidaten im Pool (nach Markt- und Historienfiltern): 104
 - Item-Datensätze verworfen: 0
 - Fehlgeschlagene API-Blöcke: 0
 
