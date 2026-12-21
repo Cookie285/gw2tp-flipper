@@ -51,14 +51,14 @@ Ausgewertet: 12 Listen vom 07.12.2026 bis 18.12.2026.
 
 | Filter | Items | Anteil |
 |---|---:|---:|
-| kein Kaufgebot oder kein Verkaufsangebot | 3367 | 12.0 % |
-| kein Spread nach Über-/Unterbieten | 274 | 1.0 % |
-| Kaufpreis unter Minimum | 6076 | 21.7 % |
-| ROI unter Minimum | 2287 | 8.2 % |
-| ROI über Maximum (Ausreißer) | 9050 | 32.3 % |
-| zu wenig Nachfrage im Orderbuch | 4204 | 15.0 % |
-| zu wenig Angebot im Orderbuch | 1097 | 3.9 % |
-| keine ausreichende Historie | 1131 | 4.0 % |
-| Tagesvolumen unter Minimum | 304 | 1.1 % |
-| Volatilität zu hoch | 151 | 0.5 % |
-| besteht alle budgetunabhängigen Filter | 88 | 0.3 % |
+| kein Kaufgebot oder kein Verkaufsangebot | 3368 | 12.0 % |
+| kein Spread nach Über-/Unterbieten | 265 | 0.9 % |
+| Kaufpreis unter Minimum | 6080 | 21.7 % |
+| ROI unter Minimum | 2303 | 8.2 % |
+| ROI über Maximum (Ausreißer) | 9054 | 32.3 % |
+| zu wenig Nachfrage im Orderbuch | 4185 | 14.9 % |
+| zu wenig Angebot im Orderbuch | 1104 | 3.9 % |
+| keine ausreichende Historie | 1121 | 4.0 % |
+| Tagesvolumen unter Minimum | 309 | 1.1 % |
+| Volatilität zu hoch | 149 | 0.5 % |
+| besteht alle budgetunabhängigen Filter | 91 | 0.3 % |
