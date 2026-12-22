@@ -1,31 +1,31 @@
 # Einkaufsliste – 2026-12-22
 
-Erstellt: 2026-12-22 11:51 UTC · Budget: 200g 0s 0c
+Erstellt: 2026-12-22 16:03 UTC · Budget: 200g 0s 0c
 
-> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (343 Snapshots, 924 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
+> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (344 Snapshots, 925 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
 
 | # | Risiko | Item | Chatcode | Kaufgebot | Stück | Verkaufspreis | Netto/Stück | ROI | Einsatz | Erw. Gewinn | Vol./Tag | Trend |
 |---:|:---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 🟡 mittel | Shaman\'s Intricate Gossamer Insignia | `[&AgF0tgAA]` | 43s 33c | 33 | 58s 58c | 6s 46c | 14.9 % | 14g 29s 89c | 2g 13s 18c | 828 | ↗ +1.1 %/Tag |
-| 2 | 🟢 gering | Super Loot Bag | `[&AgG+fgEA]` | 88s 62c | 11 | 1g 20s 89c | 14s 14c | 16.0 % | 9g 74s 82c | 1g 55s 54c | 298 | ↗ +0.2 %/Tag |
-| 3 | 🟡 mittel | Mystic Aspect | `[&AgERXAEA]` | 1g 64s 26c | 12 | 2g 18s 99c | 21s 88c | 13.3 % | 19g 71s 12c | 2g 62s 56c | 480 | ↘ -0.8 %/Tag |
-| 4 | 🟡 mittel | Empty Keg | `[&AgEgGgEA]` | 1g 20s 51c | 6 | 1g 79s 89c | 32s 40c | 26.9 % | 7g 23s 6c | 1g 94s 40c | 158 | ↘ -0.6 %/Tag |
-| 5 | 🟡 mittel | Vial of Thick Blood | `[&AgHlXgAA]` | 3s 26c | 250 | 4s 49c | 56c | 17.2 % | 8g 15s 0c | 1g 40s 0c | 6262 | ↗ +0.8 %/Tag |
-| 6 | 🟡 mittel | Dragon Bash Prize Coffer | `[&AgF/fwEA]` | 25s 38c | 41 | 34s 81c | 4s 21c | 16.6 % | 10g 40s 58c | 1g 72s 61c | 1038 | → +0.0 %/Tag |
-| 7 | 🟡 mittel | Bowl of Sweet and Spicy Butternut Squash Soup | `[&AgFhogAA]` | 30s 33c | 37 | 40s 2c | 3s 69c | 12.2 % | 11g 22s 21c | 1g 36s 53c | 930 | → +0.0 %/Tag |
-| 8 | 🟡 mittel | Cavalier\'s Intricate Gossamer Insignia | `[&AgF1tgAA]` | 45s 32c | 13 | 69s 25c | 13s 54c | 29.9 % | 5g 89s 16c | 1g 76s 2c | 345 | ↗ +0.6 %/Tag |
-| 9 | 🟡 mittel | Heavy Bone | `[&AgEZXwAA]` | 4s 20c | 250 | 5s 43c | 42c | 10.0 % | 10g 50s 0c | 1g 5s 0c | 6999 | ↗ +1.0 %/Tag |
-| 10 | 🟡 mittel | Sharp Claw | `[&AgEdXwAA]` | 3s 45c | 250 | 4s 56c | 42c | 12.2 % | 8g 62s 50c | 1g 5s 0c | 7186 | ↗ +0.4 %/Tag |
+| 1 | 🟡 mittel | Heavy Bone | `[&AgEZXwAA]` | 4s 11c | 250 | 5s 50c | 56c | 13.6 % | 10g 27s 50c | 1g 40s 0c | 7337 | ↗ +0.4 %/Tag |
+| 2 | 🟡 mittel | Dragon Bash Prize Coffer | `[&AgF/fwEA]` | 25s 39c | 46 | 34s 86c | 4s 24c | 16.7 % | 11g 67s 94c | 1g 95s 4c | 1156 | → +0.0 %/Tag |
+| 3 | 🟡 mittel | Vial of Thick Blood | `[&AgHlXgAA]` | 3s 26c | 250 | 4s 54c | 60c | 18.4 % | 8g 15s 0c | 1g 50s 0c | 6673 | ↗ +0.9 %/Tag |
+| 4 | 🟡 mittel | Empty Keg | `[&AgEgGgEA]` | 1g 20s 52c | 6 | 1g 80s 3c | 32s 51c | 27.0 % | 7g 23s 12c | 1g 95s 6c | 157 | ↘ -0.7 %/Tag |
+| 5 | 🟡 mittel | Bowl of Sweet and Spicy Butternut Squash Soup | `[&AgFhogAA]` | 30s 16c | 36 | 40s 2c | 3s 86c | 12.8 % | 10g 85s 76c | 1g 38s 96c | 921 | → +0.0 %/Tag |
+| 6 | 🟡 mittel | Cavalier\'s Intricate Gossamer Insignia | `[&AgF1tgAA]` | 45s 36c | 14 | 69s 83c | 14s 0c | 30.9 % | 6g 35s 4c | 1g 96s 0c | 355 | ↗ +0.4 %/Tag |
+| 7 | 🟡 mittel | Shaman\'s Intricate Gossamer Insignia | `[&AgF0tgAA]` | 43s 32c | 33 | 56s 75c | 4s 91c | 11.3 % | 14g 29s 56c | 1g 62s 3c | 825 | ↗ +1.1 %/Tag |
+| 8 | 🟡 mittel | Sharp Claw | `[&AgEdXwAA]` | 3s 44c | 250 | 4s 59c | 46c | 13.4 % | 8g 60s 0c | 1g 15s 0c | 7419 | ↗ +0.2 %/Tag |
+| 9 | 🟡 mittel | Dire Intricate Gossamer Insignia | `[&AgFywQAA]` | 45s 46c | 31 | 59s 19c | 4s 85c | 10.7 % | 14g 9s 26c | 1g 50s 35c | 788 | ↗ +1.0 %/Tag |
+| 10 | 🟡 mittel | Spool of Deldrimor Thread | `[&AgF6RQEA]` | 49s 53c | 10 | 73s 89c | 13s 28c | 26.8 % | 4g 95s 30c | 1g 32s 80c | 264 | ↘ -0.4 %/Tag |
 
-**Summe:** Einsatz 105g 78s 34c · erwarteter Gewinn 16g 60s 84c (nach 15 % Gebühren)
+**Summe:** Einsatz 96g 48s 48c · erwarteter Gewinn 15g 75s 24c (nach 15 % Gebühren)
 
 <details><summary>Lauf-Statistik</summary>
 
 - Modus: Historie
-- Universum (stündlich gespeichert): 808 Items
-- Snapshots im Fenster: 343, Items mit Historie: 924
+- Universum (stündlich gespeichert): 810 Items
+- Snapshots im Fenster: 344, Items mit Historie: 925
 - Preise geladen: 28029 (verworfen: 0)
-- Kandidaten im Pool (nach Markt- und Historienfiltern): 109
+- Kandidaten im Pool (nach Markt- und Historienfiltern): 105
 - Item-Datensätze verworfen: 0
 - Fehlgeschlagene API-Blöcke: 0
 
