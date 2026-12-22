@@ -1,31 +1,31 @@
-# Auswertung – 2026-12-21
+# Auswertung – 2026-12-22
 
 Rückblick auf frühere Einkaufslisten anhand der stündlichen Snapshots. Grundlage für das Feintuning der Schwellwerte in `config.yaml` (Phase 5).
 
-Ausgewertet: 13 Listen vom 07.12.2026 bis 19.12.2026.
+Ausgewertet: 12 Listen vom 08.12.2026 bis 19.12.2026.
 
 ## Gesamt
 
 | | Positionen | mit Daten | profitabel nach 48 h | Median-ROI 48 h | Preis gehalten | Gebot überholt (24 h) | Volumen beobachtet/geschätzt |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| alle | 120 | 108 | 96 % | +15.3 % | 80 % | 92 % | 0.79 |
-| Historien-Modus | 120 | 108 | 96 % | +15.3 % | 80 % | 92 % | 0.79 |
+| alle | 110 | 99 | 94 % | +15.6 % | 81 % | 94 % | 0.80 |
+| Historien-Modus | 110 | 99 | 94 % | +15.6 % | 81 % | 94 % | 0.80 |
 
 ## Nach Ampel
 
 | Ampel | Positionen | mit Daten | profitabel nach 48 h | Median-ROI 48 h | Preis gehalten | Gebot überholt (24 h) | Volumen beobachtet/geschätzt |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| grün | 24 | 20 | 94 % | +20.3 % | 78 % | 100 % | 0.65 |
-| gelb | 87 | 79 | 99 % | +15.1 % | 83 % | 90 % | 0.78 |
+| grün | 21 | 17 | 93 % | +20.2 % | 80 % | 100 % | 0.65 |
+| gelb | 80 | 73 | 97 % | +15.2 % | 84 % | 92 % | 0.79 |
 | rot | 9 | 9 | 75 % | +14.2 % | 62 % | 100 % | 1.07 |
 
 ## Nach geplanter ROI
 
 | geplanter ROI | Positionen | mit Daten | profitabel nach 48 h | Median-ROI 48 h | Preis gehalten | Gebot überholt (24 h) | Volumen beobachtet/geschätzt |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 10 % – 20 % | 71 | 68 | 95 % | +13.4 % | 77 % | 91 % | 0.80 |
-| 20 % – 35 % | 35 | 27 | 96 % | +21.7 % | 88 % | 96 % | 0.85 |
-| 35 % – 60 % | 6 | 5 | 100 % | +42.6 % | 50 % | 100 % | 0.74 |
+| 10 % – 20 % | 64 | 62 | 93 % | +13.5 % | 77 % | 93 % | 0.80 |
+| 20 % – 35 % | 33 | 25 | 96 % | +21.4 % | 87 % | 96 % | 0.87 |
+| 35 % – 60 % | 5 | 4 | 100 % | +49.6 % | 67 % | 100 % | 0.74 |
 | 60 % – 100 % | 8 | 8 | 100 % | +91.2 % | 100 % | 88 % | 0.40 |
 
 ## Nach Volatilität (CV)
@@ -33,15 +33,15 @@ Ausgewertet: 13 Listen vom 07.12.2026 bis 19.12.2026.
 | Volatilität (CV) | Positionen | mit Daten | profitabel nach 48 h | Median-ROI 48 h | Preis gehalten | Gebot überholt (24 h) | Volumen beobachtet/geschätzt |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 0 % – 2 % | 5 | 3 | 100 % | +93.7 % | 100 % | 100 % | 0.24 |
-| 2 % – 4 % | 13 | 9 | 86 % | +14.9 % | 57 % | 100 % | 0.26 |
-| 4 % – 7 % | 102 | 96 | 97 % | +15.3 % | 82 % | 92 % | 0.80 |
+| 2 % – 4 % | 12 | 8 | 83 % | +17.5 % | 67 % | 100 % | 0.58 |
+| 4 % – 7 % | 93 | 88 | 95 % | +15.3 % | 81 % | 93 % | 0.82 |
 
 ## Nach Tagesvolumen
 
 | Tagesvolumen | Positionen | mit Daten | profitabel nach 48 h | Median-ROI 48 h | Preis gehalten | Gebot überholt (24 h) | Volumen beobachtet/geschätzt |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 0 – 200 | 43 | 37 | 94 % | +19.1 % | 88 % | 91 % | 0.79 |
-| 200 – 1.000 | 67 | 61 | 96 % | +15.0 % | 75 % | 92 % | 0.78 |
+| 0 – 200 | 40 | 34 | 94 % | +18.9 % | 87 % | 91 % | 0.77 |
+| 200 – 1.000 | 60 | 55 | 94 % | +15.1 % | 76 % | 94 % | 0.81 |
 | 1.000 – 5.000 | 7 | 7 | 100 % | +14.6 % | 100 % | 100 % | 1.09 |
 | 5.000 – 20.000 | 3 | 3 | 100 % | +15.1 % | 67 % | 100 % | 1.32 |
 
@@ -51,14 +51,14 @@ Ausgewertet: 13 Listen vom 07.12.2026 bis 19.12.2026.
 
 | Filter | Items | Anteil |
 |---|---:|---:|
-| kein Kaufgebot oder kein Verkaufsangebot | 3365 | 12.0 % |
-| kein Spread nach Über-/Unterbieten | 271 | 1.0 % |
-| Kaufpreis unter Minimum | 6087 | 21.7 % |
-| ROI unter Minimum | 2278 | 8.1 % |
-| ROI über Maximum (Ausreißer) | 9062 | 32.3 % |
-| zu wenig Nachfrage im Orderbuch | 4199 | 15.0 % |
-| zu wenig Angebot im Orderbuch | 1086 | 3.9 % |
-| keine ausreichende Historie | 1114 | 4.0 % |
-| Tagesvolumen unter Minimum | 310 | 1.1 % |
-| Volatilität zu hoch | 156 | 0.6 % |
+| kein Kaufgebot oder kein Verkaufsangebot | 3366 | 12.0 % |
+| kein Spread nach Über-/Unterbieten | 269 | 1.0 % |
+| Kaufpreis unter Minimum | 6081 | 21.7 % |
+| ROI unter Minimum | 2243 | 8.0 % |
+| ROI über Maximum (Ausreißer) | 9089 | 32.4 % |
+| zu wenig Nachfrage im Orderbuch | 4202 | 15.0 % |
+| zu wenig Angebot im Orderbuch | 1098 | 3.9 % |
+| keine ausreichende Historie | 1125 | 4.0 % |
+| Tagesvolumen unter Minimum | 306 | 1.1 % |
+| Volatilität zu hoch | 149 | 0.5 % |
 | besteht alle budgetunabhängigen Filter | 101 | 0.4 % |
