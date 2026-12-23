@@ -1,31 +1,31 @@
 # Einkaufsliste – 2026-12-23
 
-Erstellt: 2026-12-23 14:04 UTC · Budget: 200g 0s 0c
+Erstellt: 2026-12-23 19:35 UTC · Budget: 200g 0s 0c
 
-> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (345 Snapshots, 920 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
+> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (345 Snapshots, 915 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
 
 | # | Risiko | Item | Chatcode | Kaufgebot | Stück | Verkaufspreis | Netto/Stück | ROI | Einsatz | Erw. Gewinn | Vol./Tag | Trend |
 |---:|:---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 🟡 mittel | Scale | `[&AgHeXgAA]` | 4s 14c | 250 | 5s 52c | 55c | 13.3 % | 10g 35s 0c | 1g 37s 50c | 8259 | ↗ +0.5 %/Tag |
-| 2 | 🟡 mittel | Heavy Bone | `[&AgEZXwAA]` | 4s 14c | 250 | 5s 56c | 58c | 14.0 % | 10g 35s 0c | 1g 45s 0c | 6324 | → +0.0 %/Tag |
-| 3 | 🟡 mittel | Empty Keg | `[&AgEgGgEA]` | 1g 20s 65c | 6 | 1g 79s 57c | 31s 98c | 26.5 % | 7g 23s 90c | 1g 91s 88c | 161 | ↘ -0.6 %/Tag |
-| 4 | 🟡 mittel | Vial of Blood | `[&AgHkXgAA]` | 3s 16c | 250 | 4s 37c | 55c | 17.4 % | 7g 90s 0c | 1g 37s 50c | 9105 | ↗ +0.8 %/Tag |
-| 5 | 🟢 gering | Four Winds Prize Bag | `[&AgEagQEA]` | 49s 1c | 13 | 68s 25c | 9s 0c | 18.4 % | 6g 37s 13c | 1g 17s 0c | 331 | → -0.1 %/Tag |
-| 6 | 🟡 mittel | Cavalier\'s Intricate Gossamer Insignia | `[&AgF1tgAA]` | 45s 51c | 11 | 68s 96c | 13s 10c | 28.8 % | 5g 0s 61c | 1g 44s 10c | 278 | ↗ +2.2 %/Tag |
-| 7 | 🟡 mittel | Bowl of Tropical Fruit Salad | `[&AgG5jwAA]` | 13s 78c | 21 | 22s 83c | 5s 63c | 40.9 % | 2g 89s 38c | 1g 18s 23c | 537 | ↘ -0.5 %/Tag |
-| 8 | 🟡 mittel | Large Skull | `[&AgEuXwAA]` | 23s 79c | 24 | 33s 18c | 4s 41c | 18.5 % | 5g 70s 96c | 1g 5s 84c | 605 | → -0.1 %/Tag |
-| 9 | 🟡 mittel | Piece of Mother\-of\-Pearl | `[&AgGdFQEA]` | 27s 39c | 18 | 38s 95c | 5s 71c | 20.8 % | 4g 93s 2c | 1g 2s 78c | 458 | → +0.1 %/Tag |
-| 10 | 🔴 erhöht | Spool of Deldrimor Thread | `[&AgF6RQEA]` | 49s 56c | 11 | 72s 98c | 12s 47c | 25.2 % | 5g 45s 16c | 1g 37s 17c | 284 | ↘ -1.1 %/Tag |
+| 1 | 🟡 mittel | Cut of Quality Red Meat | `[&AgFnZgEA]` | 13s 52c | 118 | 17s 84c | 1s 65c | 12.2 % | 15g 95s 36c | 1g 94s 70c | 2952 | → +0.1 %/Tag |
+| 2 | 🟡 mittel | Shaman\'s Intricate Gossamer Insignia | `[&AgF0tgAA]` | 46s 42c | 34 | 60s 82c | 5s 28c | 11.4 % | 15g 78s 28c | 1g 79s 52c | 872 | → +0.2 %/Tag |
+| 3 | 🟡 mittel | Scale | `[&AgHeXgAA]` | 4s 22c | 250 | 5s 48c | 44c | 10.4 % | 10g 55s 0c | 1g 10s 0c | 7585 | ↗ +0.6 %/Tag |
+| 4 | 🟡 mittel | Bowl of Sweet and Spicy Butternut Squash Soup | `[&AgFhogAA]` | 30s 3c | 33 | 40s 2c | 3s 99c | 13.3 % | 9g 90s 99c | 1g 31s 67c | 847 | → +0.0 %/Tag |
+| 5 | 🟡 mittel | Glacial Shard | `[&AgH+XgAA]` | 49s 8c | 31 | 63s 91c | 5s 24c | 10.7 % | 15g 21s 48c | 1g 62s 44c | 791 | ↗ +0.5 %/Tag |
+| 6 | 🟡 mittel | Heavy Bone | `[&AgEZXwAA]` | 4s 25c | 240 | 5s 53c | 45c | 10.6 % | 10g 20s 0c | 1g 8s 0c | 6010 | → +0.1 %/Tag |
+| 7 | 🟡 mittel | Vial of Blood | `[&AgHkXgAA]` | 3s 26c | 250 | 4s 31c | 40c | 12.3 % | 8g 15s 0c | 1g 0s 0c | 8938 | ↗ +1.0 %/Tag |
+| 8 | 🟢 gering | Maguuma Lily | `[&AgEtFQEA]` | 59s 8c | 6 | 82s 9c | 10s 70c | 18.1 % | 3g 54s 48c | 64s 20c | 162 | ↗ +0.5 %/Tag |
+| 9 | 🔴 erhöht | Spool of Deldrimor Thread | `[&AgF6RQEA]` | 51s 0c | 9 | 73s 91c | 11s 82c | 23.2 % | 4g 59s 0c | 1g 6s 38c | 229 | ↘ -1.1 %/Tag |
+| 10 | 🟡 mittel | Soldier\'s Intricate Gossamer Insignia | `[&AgF4tgAA]` | 45s 74c | 7 | 65s 94c | 10s 31c | 22.5 % | 3g 20s 18c | 72s 17c | 184 | ↘ -0.2 %/Tag |
 
-**Summe:** Einsatz 66g 20s 16c · erwarteter Gewinn 13g 37s 0c (nach 15 % Gebühren)
+**Summe:** Einsatz 97g 9s 77c · erwarteter Gewinn 12g 29s 8c (nach 15 % Gebühren)
 
 <details><summary>Lauf-Statistik</summary>
 
 - Modus: Historie
-- Universum (stündlich gespeichert): 809 Items
-- Snapshots im Fenster: 345, Items mit Historie: 920
+- Universum (stündlich gespeichert): 810 Items
+- Snapshots im Fenster: 345, Items mit Historie: 915
 - Preise geladen: 28029 (verworfen: 0)
-- Kandidaten im Pool (nach Markt- und Historienfiltern): 108
+- Kandidaten im Pool (nach Markt- und Historienfiltern): 110
 - Item-Datensätze verworfen: 0
 - Fehlgeschlagene API-Blöcke: 0
 
