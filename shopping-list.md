@@ -1,31 +1,31 @@
 # Einkaufsliste – 2026-12-27
 
-Erstellt: 2026-12-27 11:40 UTC · Budget: 200g 0s 0c
+Erstellt: 2026-12-27 17:10 UTC · Budget: 200g 0s 0c
 
-> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (345 Snapshots, 917 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
+> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (345 Snapshots, 916 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
 
 | # | Risiko | Item | Chatcode | Kaufgebot | Stück | Verkaufspreis | Netto/Stück | ROI | Einsatz | Erw. Gewinn | Vol./Tag | Trend |
 |---:|:---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 🟡 mittel | Mystic Aspect | `[&AgERXAEA]` | 1g 66s 40c | 12 | 2g 19s 18c | 19s 90c | 12.0 % | 19g 96s 80c | 2g 38s 80c | 374 | ↗ +0.8 %/Tag |
-| 2 | 🟡 mittel | Shaman\'s Intricate Gossamer Insignia | `[&AgF0tgAA]` | 46s 83c | 33 | 63s 81c | 7s 41c | 15.8 % | 15g 45s 39c | 2g 44s 53c | 841 | ↗ +1.3 %/Tag |
-| 3 | 🟢 gering | Four Winds Prize Bag | `[&AgEagQEA]` | 50s 24c | 17 | 68s 17c | 7s 70c | 15.3 % | 8g 54s 8c | 1g 30s 90c | 433 | → +0.1 %/Tag |
-| 4 | 🟡 mittel | Bell Focus Skin | `[&AgFHlgAA]` | 2s 1c | 130 | 3s 88c | 1s 29c | 64.2 % | 2g 61s 30c | 1g 67s 70c | 3263 | ↘ -0.8 %/Tag |
-| 5 | 🟡 mittel | Dire Intricate Gossamer Insignia | `[&AgFywQAA]` | 47s 9c | 27 | 60s 96c | 4s 72c | 10.0 % | 12g 71s 43c | 1g 27s 44c | 682 | ↗ +0.8 %/Tag |
-| 6 | 🟡 mittel | Badge of Tribute | `[&AgExFwEA]` | 18s 3c | 30 | 26s 18c | 4s 22c | 23.4 % | 5g 40s 90c | 1g 26s 60c | 760 | ↘ -0.2 %/Tag |
-| 7 | 🟡 mittel | Superior Sigil of Force | `[&AgEnYAAA]` | 65s 15c | 14 | 85s 64c | 7s 65c | 11.7 % | 9g 12s 10c | 1g 7s 10c | 359 | ↗ +0.4 %/Tag |
-| 8 | 🟢 gering | Spool of Deldrimor Thread | `[&AgF6RQEA]` | 52s 60c | 9 | 73s 89c | 10s 21c | 19.4 % | 4g 73s 40c | 91s 89c | 246 | ↗ +0.6 %/Tag |
-| 9 | 🟡 mittel | Toy Sword Skin | `[&AgE8lgAA]` | 2s 12c | 98 | 3s 89c | 1s 19c | 56.1 % | 2g 7s 76c | 1g 16s 62c | 2457 | ↘ -0.9 %/Tag |
-| 10 | 🟡 mittel | Glacial Shard | `[&AgH+XgAA]` | 46s 34c | 23 | 60s 61c | 5s 18c | 11.2 % | 10g 65s 82c | 1g 19s 14c | 595 | → -0.2 %/Tag |
+| 1 | 🟡 mittel | Vicious Claw | `[&AgEfXwAA]` | 18s 88c | 105 | 26s 82c | 3s 92c | 20.8 % | 19g 82s 40c | 4g 11s 60c | 8229 | ↘ -0.2 %/Tag |
+| 2 | 🟡 mittel | Powerful Venom Sac | `[&AgHbXgAA]` | 17s 25c | 115 | 23s 11c | 2s 39c | 13.9 % | 19g 83s 75c | 2g 74s 85c | 7968 | ↘ -0.3 %/Tag |
+| 3 | 🟡 mittel | Vicious Fang | `[&AgElXwAA]` | 17s 66c | 113 | 23s 3c | 1s 92c | 10.9 % | 19g 95s 58c | 2g 16s 96c | 7655 | ↗ +0.3 %/Tag |
+| 4 | 🟡 mittel | Mystic Aspect | `[&AgERXAEA]` | 1g 66s 46c | 12 | 2g 19s 20c | 19s 86c | 11.9 % | 19g 97s 52c | 2g 38s 32c | 451 | ↗ +0.8 %/Tag |
+| 5 | 🟡 mittel | Shaman\'s Intricate Gossamer Insignia | `[&AgF0tgAA]` | 46s 84c | 32 | 63s 89c | 7s 47c | 15.9 % | 14g 98s 88c | 2g 39s 4c | 800 | ↗ +1.3 %/Tag |
+| 6 | 🟡 mittel | Slab of Poultry Meat | `[&AgEoXwAA]` | 14s 21c | 82 | 18s 97c | 1s 91c | 13.4 % | 11g 65s 22c | 1g 56s 62c | 2058 | ↗ +1.0 %/Tag |
+| 7 | 🟡 mittel | Dire Intricate Gossamer Insignia | `[&AgFywQAA]` | 47s 11c | 27 | 60s 98c | 4s 72c | 10.0 % | 12g 71s 97c | 1g 27s 44c | 678 | ↗ +0.7 %/Tag |
+| 8 | 🟡 mittel | Superior Sigil of Force | `[&AgEnYAAA]` | 65s 15c | 13 | 86s 68c | 8s 53c | 13.1 % | 8g 46s 95c | 1g 10s 89c | 349 | ↗ +0.4 %/Tag |
+| 9 | 🟢 gering | Spool of Deldrimor Thread | `[&AgF6RQEA]` | 52s 63c | 9 | 73s 90c | 10s 18c | 19.3 % | 4g 73s 67c | 91s 62c | 246 | ↗ +0.6 %/Tag |
+| 10 | 🟡 mittel | Badge of Tribute | `[&AgExFwEA]` | 18s 4c | 27 | 26s 18c | 4s 21c | 23.3 % | 4g 87s 8c | 1g 13s 67c | 696 | ↘ -0.5 %/Tag |
 
-**Summe:** Einsatz 91g 28s 98c · erwarteter Gewinn 14g 70s 72c (nach 15 % Gebühren)
+**Summe:** Einsatz 137g 3s 2c · erwarteter Gewinn 19g 81s 1c (nach 15 % Gebühren)
 
 <details><summary>Lauf-Statistik</summary>
 
 - Modus: Historie
-- Universum (stündlich gespeichert): 810 Items
-- Snapshots im Fenster: 345, Items mit Historie: 917
+- Universum (stündlich gespeichert): 808 Items
+- Snapshots im Fenster: 345, Items mit Historie: 916
 - Preise geladen: 28029 (verworfen: 0)
-- Kandidaten im Pool (nach Markt- und Historienfiltern): 106
+- Kandidaten im Pool (nach Markt- und Historienfiltern): 107
 - Item-Datensätze verworfen: 0
 - Fehlgeschlagene API-Blöcke: 0
 
