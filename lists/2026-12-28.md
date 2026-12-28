@@ -1,29 +1,29 @@
 # Einkaufsliste – 2026-12-28
 
-Erstellt: 2026-12-28 15:11 UTC · Budget: 200g 0s 0c
+Erstellt: 2026-12-28 20:41 UTC · Budget: 200g 0s 0c
 
-> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (345 Snapshots, 916 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
+> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (346 Snapshots, 915 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
 
 | # | Risiko | Item | Chatcode | Kaufgebot | Stück | Verkaufspreis | Netto/Stück | ROI | Einsatz | Erw. Gewinn | Vol./Tag | Trend |
 |---:|:---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 🟡 mittel | Slab of Poultry Meat | `[&AgEoXwAA]` | 14s 25c | 87 | 18s 99c | 1s 89c | 13.3 % | 12g 39s 75c | 1g 64s 43c | 2187 | ↗ +0.9 %/Tag |
-| 2 | 🟡 mittel | Vial of Blood | `[&AgHkXgAA]` | 3s 38c | 250 | 4s 46c | 41c | 12.1 % | 8g 45s 0c | 1g 2s 50c | 10022 | ↗ +1.1 %/Tag |
-| 3 | 🟡 mittel | Superior Sigil of Force | `[&AgEnYAAA]` | 65s 16c | 13 | 86s 97c | 8s 76c | 13.4 % | 8g 47s 8c | 1g 13s 88c | 345 | ↗ +0.3 %/Tag |
-| 4 | 🟡 mittel | Jorbreaker | `[&AgE4qQAA]` | 4g 47s 15c | 3 | 5g 83s 14c | 48s 52c | 10.9 % | 13g 41s 45c | 1g 45s 56c | 89 | ↗ +0.7 %/Tag |
-| 5 | 🟢 gering | Dragon\'s Revelry Starcake | `[&AgEeqgAA]` | 43s 12c | 7 | 66s 22c | 13s 17c | 30.5 % | 3g 1s 84c | 92s 19c | 183 | ↘ -0.3 %/Tag |
-| 6 | 🟡 mittel | Djinn Energy Cluster | `[&AgEmZAEA]` | 65s 65c | 2 | 1g 53s 99c | 65s 24c | 99.4 % | 1g 31s 30c | 1g 30s 48c | 59 | ↗ +1.1 %/Tag |
-| 7 | 🟡 mittel | Masterwork Rift Motivation | `[&AgEMiAEA]` | 1g 60s 55c | 5 | 2g 12s 90c | 20s 41c | 12.7 % | 8g 2s 75c | 1g 2s 5c | 126 | → +0.1 %/Tag |
-| 8 | 🟡 mittel | Bowl of Saffron\-Mango Ice Cream | `[&AgFClQAA]` | 33s 42c | 4 | 54s 40c | 12s 82c | 38.4 % | 1g 33s 68c | 51s 28c | 112 | – |
-| 9 | 🟡 mittel | Plate of Piquant Plant Food | `[&AgFrBQEA]` | 45s 50c | 6 | 65s 66c | 10s 31c | 22.7 % | 2g 73s 0c | 61s 86c | 151 | ↘ -0.4 %/Tag |
-| 10 | 🟢 gering | Oiled Forged Scrap | `[&AgFsQwEA]` | 44s 4c | 3 | 68s 26c | 13s 98c | 31.7 % | 1g 32s 12c | 41s 94c | 84 | ↘ -0.2 %/Tag |
+| 1 | 🟡 mittel | Shaman\'s Intricate Gossamer Insignia | `[&AgF0tgAA]` | 47s 3c | 30 | 61s 33c | 5s 10c | 10.8 % | 14g 10s 90c | 1g 53s 0c | 755 | ↗ +2.1 %/Tag |
+| 2 | 🟡 mittel | Superior Sigil of Force | `[&AgEnYAAA]` | 65s 19c | 13 | 87s 45c | 9s 14c | 14.0 % | 8g 47s 47c | 1g 18s 82c | 335 | ↗ +0.3 %/Tag |
+| 3 | 🟢 gering | Flatbread | `[&AgE7KwEA]` | 12s 59c | 26 | 19s 80c | 4s 24c | 33.7 % | 3g 27s 34c | 1g 10s 24c | 651 | ↘ -0.5 %/Tag |
+| 4 | 🟡 mittel | Jorbreaker | `[&AgE4qQAA]` | 4g 47s 47c | 3 | 5g 83s 23c | 48s 28c | 10.8 % | 13g 42s 41c | 1g 44s 84c | 93 | ↗ +0.8 %/Tag |
+| 5 | 🟢 gering | Dragon\'s Revelry Starcake | `[&AgEeqgAA]` | 43s 12c | 6 | 66s 22c | 13s 17c | 30.5 % | 2g 58s 72c | 79s 2c | 160 | ↘ -0.3 %/Tag |
+| 6 | 🟡 mittel | Masterwork Rift Motivation | `[&AgEMiAEA]` | 1g 61s 68c | 5 | 2g 12s 89c | 19s 28c | 11.9 % | 8g 8s 40c | 96s 40c | 126 | → +0.1 %/Tag |
+| 7 | 🟡 mittel | Djinn Energy Cluster | `[&AgEmZAEA]` | 65s 67c | 2 | 1g 39s 99c | 53s 32c | 81.2 % | 1g 31s 34c | 1g 6s 64c | 59 | ↗ +1.1 %/Tag |
+| 8 | 🟡 mittel | Bowl of Saffron\-Mango Ice Cream | `[&AgFClQAA]` | 33s 42c | 4 | 59s 91c | 17s 50c | 52.4 % | 1g 33s 68c | 70s 0c | 112 | – |
+| 9 | 🟢 gering | Oiled Forged Scrap | `[&AgFsQwEA]` | 43s 92c | 4 | 68s 26c | 14s 10c | 32.1 % | 1g 75s 68c | 56s 40c | 105 | ↘ -0.2 %/Tag |
+| 10 | 🟡 mittel | Plate of Piquant Plant Food | `[&AgFrBQEA]` | 45s 50c | 5 | 65s 75c | 10s 38c | 22.8 % | 2g 27s 50c | 51s 90c | 146 | ↘ -0.3 %/Tag |
 
-**Summe:** Einsatz 60g 47s 97c · erwarteter Gewinn 10g 6s 17c (nach 15 % Gebühren)
+**Summe:** Einsatz 56g 63s 44c · erwarteter Gewinn 9g 87s 26c (nach 15 % Gebühren)
 
 <details><summary>Lauf-Statistik</summary>
 
 - Modus: Historie
-- Universum (stündlich gespeichert): 809 Items
-- Snapshots im Fenster: 345, Items mit Historie: 916
+- Universum (stündlich gespeichert): 810 Items
+- Snapshots im Fenster: 346, Items mit Historie: 915
 - Preise geladen: 28029 (verworfen: 0)
 - Kandidaten im Pool (nach Markt- und Historienfiltern): 107
 - Item-Datensätze verworfen: 0
