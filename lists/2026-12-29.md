@@ -1,31 +1,31 @@
 # Einkaufsliste – 2026-12-29
 
-Erstellt: 2026-12-29 07:42 UTC · Budget: 200g 0s 0c
+Erstellt: 2026-12-29 12:51 UTC · Budget: 200g 0s 0c
 
-> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (345 Snapshots, 921 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
+> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (335 Snapshots, 921 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
 
 | # | Risiko | Item | Chatcode | Kaufgebot | Stück | Verkaufspreis | Netto/Stück | ROI | Einsatz | Erw. Gewinn | Vol./Tag | Trend |
 |---:|:---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 🟡 mittel | Mystic Aspect | `[&AgERXAEA]` | 1g 52s 26c | 13 | 2g 10s 9c | 26s 32c | 17.3 % | 19g 79s 38c | 3g 42s 16c | 433 | ↘ -0.6 %/Tag |
-| 2 | 🟡 mittel | Sharp Claw | `[&AgEdXwAA]` | 3s 36c | 250 | 4s 82c | 74c | 22.0 % | 8g 40s 0c | 1g 85s 0c | 7344 | ↗ +0.6 %/Tag |
-| 3 | 🟡 mittel | Peppermint Omnomberry Bar | `[&AgFLLwEA]` | 10s 30c | 29 | 19s 79c | 6s 52c | 63.3 % | 2g 98s 70c | 1g 89s 8c | 736 | ↗ +0.9 %/Tag |
-| 4 | 🟡 mittel | Super Loot Bag | `[&AgG+fgEA]` | 90s 14c | 16 | 1g 20s 99c | 12s 70c | 14.1 % | 14g 42s 24c | 2g 3s 20c | 411 | ↗ +1.5 %/Tag |
-| 5 | 🟡 mittel | Superior Sigil of Force | `[&AgEnYAAA]` | 65s 14c | 13 | 86s 13c | 8s 7c | 12.4 % | 8g 46s 82c | 1g 4s 91c | 337 | → +0.2 %/Tag |
-| 6 | 🟡 mittel | Jorbreaker | `[&AgE4qQAA]` | 4g 47s 37c | 3 | 5g 83s 22c | 48s 37c | 10.8 % | 13g 42s 11c | 1g 45s 11c | 97 | ↗ +0.9 %/Tag |
-| 7 | 🟡 mittel | Passion Flower | `[&AgETlAAA]` | 29s 19c | 27 | 38s 85c | 3s 83c | 13.1 % | 7g 88s 13c | 1g 3s 41c | 696 | ↗ +1.1 %/Tag |
-| 8 | 🟡 mittel | Flatbread | `[&AgE7KwEA]` | 12s 61c | 26 | 19s 38c | 3s 86c | 30.6 % | 3g 27s 86c | 1g 0s 36c | 672 | ↘ -0.9 %/Tag |
-| 9 | 🟢 gering | Dragon\'s Revelry Starcake | `[&AgEeqgAA]` | 43s 20c | 6 | 66s 23c | 13s 10c | 30.3 % | 2g 59s 20c | 78s 60c | 171 | ↘ -0.5 %/Tag |
-| 10 | 🟡 mittel | Djinn Energy Cluster | `[&AgEmZAEA]` | 65s 70c | 2 | 1g 39s 99c | 53s 29c | 81.1 % | 1g 31s 40c | 1g 6s 58c | 59 | ↗ +0.2 %/Tag |
+| 1 | 🟡 mittel | Mystic Aspect | `[&AgERXAEA]` | 1g 52s 37c | 13 | 2g 8s 99c | 25s 27c | 16.6 % | 19g 80s 81c | 3g 28s 51c | 432 | ↘ -0.6 %/Tag |
+| 2 | 🟡 mittel | Smooth Scale | `[&AgHfXgAA]` | 4s 33c | 250 | 5s 96c | 73c | 16.9 % | 10g 82s 50c | 1g 82s 50c | 8066 | ↗ +1.1 %/Tag |
+| 3 | 🟡 mittel | Super Loot Bag | `[&AgG+fgEA]` | 90s 16c | 15 | 1g 24s 46c | 15s 63c | 17.3 % | 13g 52s 40c | 2g 34s 45c | 385 | ↗ +1.5 %/Tag |
+| 4 | 🟡 mittel | Peppermint Omnomberry Bar | `[&AgFLLwEA]` | 10s 37c | 29 | 19s 80c | 6s 46c | 62.3 % | 3g 0s 73c | 1g 87s 34c | 736 | ↗ +0.9 %/Tag |
+| 5 | 🟡 mittel | Engraved Totem | `[&AgErXwAA]` | 3s 68c | 250 | 4s 88c | 47c | 12.8 % | 9g 20s 0c | 1g 17s 50c | 7343 | → -0.1 %/Tag |
+| 6 | 🟡 mittel | Superior Sigil of Force | `[&AgEnYAAA]` | 65s 17c | 13 | 86s 14c | 8s 5c | 12.4 % | 8g 47s 21c | 1g 4s 65c | 327 | → +0.2 %/Tag |
+| 7 | 🟡 mittel | Jorbreaker | `[&AgE4qQAA]` | 4g 47s 40c | 3 | 5g 83s 21c | 48s 33c | 10.8 % | 13g 42s 20c | 1g 44s 99c | 98 | ↗ +0.9 %/Tag |
+| 8 | 🟡 mittel | Passion Flower | `[&AgETlAAA]` | 29s 22c | 28 | 38s 84c | 3s 80c | 13.0 % | 8g 18s 16c | 1g 6s 40c | 705 | ↗ +1.1 %/Tag |
+| 9 | 🟢 gering | Dragon\'s Revelry Starcake | `[&AgEeqgAA]` | 43s 22c | 7 | 66s 22c | 13s 7c | 30.2 % | 3g 2s 54c | 91s 49c | 176 | ↘ -0.5 %/Tag |
+| 10 | 🟡 mittel | Bowl of Saffron\-Mango Ice Cream | `[&AgFClQAA]` | 33s 53c | 4 | 59s 89c | 17s 38c | 51.8 % | 1g 34s 12c | 69s 52c | 112 | – |
 
-**Summe:** Einsatz 82g 55s 84c · erwarteter Gewinn 15g 58s 41c (nach 15 % Gebühren)
+**Summe:** Einsatz 90g 80s 67c · erwarteter Gewinn 15g 67s 35c (nach 15 % Gebühren)
 
 <details><summary>Lauf-Statistik</summary>
 
 - Modus: Historie
 - Universum (stündlich gespeichert): 811 Items
-- Snapshots im Fenster: 345, Items mit Historie: 921
+- Snapshots im Fenster: 335, Items mit Historie: 921
 - Preise geladen: 28029 (verworfen: 0)
-- Kandidaten im Pool (nach Markt- und Historienfiltern): 108
+- Kandidaten im Pool (nach Markt- und Historienfiltern): 104
 - Item-Datensätze verworfen: 0
 - Fehlgeschlagene API-Blöcke: 0
 
