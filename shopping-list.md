@@ -1,31 +1,31 @@
 # Einkaufsliste – 2026-12-31
 
-Erstellt: 2026-12-31 09:15 UTC · Budget: 200g 0s 0c
+Erstellt: 2026-12-31 12:32 UTC · Budget: 200g 0s 0c
 
-> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (345 Snapshots, 922 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
+> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (339 Snapshots, 922 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
 
 | # | Risiko | Item | Chatcode | Kaufgebot | Stück | Verkaufspreis | Netto/Stück | ROI | Einsatz | Erw. Gewinn | Vol./Tag | Trend |
 |---:|:---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 🟢 gering | Shaman\'s Intricate Gossamer Insignia | `[&AgF0tgAA]` | 47s 97c | 31 | 64s 95c | 7s 23c | 15.1 % | 14g 87s 7c | 2g 24s 13c | 779 | → +0.0 %/Tag |
-| 2 | 🟢 gering | Vial of Blood | `[&AgHkXgAA]` | 3s 13c | 250 | 4s 41c | 62c | 19.8 % | 7g 82s 50c | 1g 55s 0c | 8576 | ↗ +0.7 %/Tag |
-| 3 | 🟡 mittel | Candy Corn Cob | `[&AgEluwAA]` | 3g 36s 10c | 5 | 4g 49s 52c | 45s 99c | 13.7 % | 16g 80s 50c | 2g 29s 95c | 176 | ↗ +0.9 %/Tag |
-| 4 | 🟡 mittel | Venom Sac | `[&AgHYXgAA]` | 3s 2c | 229 | 4s 45c | 76c | 25.2 % | 6g 91s 58c | 1g 74s 4c | 5735 | ↘ -0.9 %/Tag |
-| 5 | 🟡 mittel | Jorbreaker | `[&AgE4qQAA]` | 4g 47s 70c | 4 | 5g 88s 54c | 52s 56c | 11.7 % | 17g 90s 80c | 2g 10s 24c | 129 | ↗ +0.9 %/Tag |
-| 6 | 🔴 erhöht | Mystic Aspect | `[&AgERXAEA]` | 1g 53s 9c | 13 | 2g 5s 99c | 22s 0c | 14.4 % | 19g 90s 17c | 2g 86s 0c | 408 | ↘ -1.1 %/Tag |
-| 7 | 🟡 mittel | Elonian Leather Square | `[&AgGTtgAA]` | 92s 51c | 13 | 1g 19s 97c | 9s 46c | 10.2 % | 12g 2s 63c | 1g 22s 98c | 347 | → +0.0 %/Tag |
-| 8 | 🟡 mittel | Rare Rift Motivation | `[&AgFNigEA]` | 2g 69s 93c | 4 | 3g 54s 91c | 31s 74c | 11.8 % | 10g 79s 72c | 1g 26s 96c | 107 | → +0.2 %/Tag |
-| 9 | 🟡 mittel | Super Loot Bag | `[&AgG+fgEA]` | 92s 53c | 8 | 1g 24s 43c | 13s 24c | 14.3 % | 7g 40s 24c | 1g 5s 92c | 218 | ↗ +0.2 %/Tag |
-| 10 | 🟡 mittel | Dragon\'s Revelry Starcake | `[&AgEeqgAA]` | 43s 50c | 7 | 66s 22c | 12s 79c | 29.4 % | 3g 4s 50c | 89s 53c | 185 | ↘ -0.6 %/Tag |
+| 1 | 🟢 gering | Shaman\'s Intricate Gossamer Insignia | `[&AgF0tgAA]` | 48s 30c | 31 | 67s 83c | 9s 36c | 19.4 % | 14g 97s 30c | 2g 90s 16c | 789 | → +0.0 %/Tag |
+| 2 | 🟡 mittel | Candy Corn Cob | `[&AgEluwAA]` | 3g 36s 44c | 5 | 4g 49s 49c | 45s 63c | 13.6 % | 16g 82s 20c | 2g 28s 15c | 176 | ↗ +0.9 %/Tag |
+| 3 | 🟡 mittel | Jorbreaker | `[&AgE4qQAA]` | 4g 47s 71c | 4 | 5g 88s 52c | 52s 53c | 11.7 % | 17g 90s 84c | 2g 10s 12c | 129 | ↗ +0.9 %/Tag |
+| 4 | 🔴 erhöht | Mystic Aspect | `[&AgERXAEA]` | 1g 54s 9c | 12 | 2g 5s 96c | 20s 97c | 13.6 % | 18g 49s 8c | 2g 51s 64c | 416 | ↘ -1.1 %/Tag |
+| 5 | 🟡 mittel | Superior Sigil of Force | `[&AgEnYAAA]` | 67s 63c | 15 | 87s 98c | 7s 15c | 10.6 % | 10g 14s 45c | 1g 7s 25c | 375 | ↗ +0.2 %/Tag |
+| 6 | 🟡 mittel | Super Loot Bag | `[&AgG+fgEA]` | 90s 53c | 8 | 1g 24s 42c | 15s 23c | 16.8 % | 7g 24s 24c | 1g 21s 84c | 222 | ↗ +0.2 %/Tag |
+| 7 | 🟡 mittel | Rare Rift Motivation | `[&AgFNigEA]` | 2g 70s 25c | 4 | 3g 54s 90c | 31s 41c | 11.6 % | 10g 81s 0c | 1g 25s 64c | 106 | → +0.2 %/Tag |
+| 8 | 🟡 mittel | Dragon\'s Revelry Starcake | `[&AgEeqgAA]` | 43s 50c | 7 | 66s 21c | 12s 78c | 29.4 % | 3g 4s 50c | 89s 46c | 188 | ↘ -0.6 %/Tag |
+| 9 | 🟢 gering | Lunar New Year Firework | `[&AgERDAEA]` | 16s 4c | 4 | 33s 32c | 12s 28c | 76.6 % | 64s 16c | 49s 12c | 118 | → +0.1 %/Tag |
+| 10 | 🟡 mittel | \+7 Agony Infusion | `[&AgEWwQAA]` | 99s 16c | 5 | 1g 28s 98c | 10s 47c | 10.6 % | 4g 95s 80c | 52s 35c | 147 | ↗ +0.2 %/Tag |
 
-**Summe:** Einsatz 117g 49s 71c · erwarteter Gewinn 17g 24s 75c (nach 15 % Gebühren)
+**Summe:** Einsatz 105g 3s 57c · erwarteter Gewinn 15g 25s 73c (nach 15 % Gebühren)
 
 <details><summary>Lauf-Statistik</summary>
 
 - Modus: Historie
-- Universum (stündlich gespeichert): 811 Items
-- Snapshots im Fenster: 345, Items mit Historie: 922
+- Universum (stündlich gespeichert): 810 Items
+- Snapshots im Fenster: 339, Items mit Historie: 922
 - Preise geladen: 28029 (verworfen: 0)
-- Kandidaten im Pool (nach Markt- und Historienfiltern): 110
+- Kandidaten im Pool (nach Markt- und Historienfiltern): 104
 - Item-Datensätze verworfen: 0
 - Fehlgeschlagene API-Blöcke: 0
 
