@@ -1,31 +1,31 @@
 # Einkaufsliste – 2027-01-01
 
-Erstellt: 2027-01-01 18:17 UTC · Budget: 200g 0s 0c
+Erstellt: 2027-01-01 23:47 UTC · Budget: 200g 0s 0c
 
-> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (345 Snapshots, 918 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
+> Volumen, Volatilität und Trend stammen aus den stündlichen Snapshots der letzten 7 Tage (345 Snapshots, 917 Items mit Historie). Das Volumen ist eine Schätzung aus Mengenänderungen. Preise vor dem Kauf im Spiel kontrollieren. Es wird nichts automatisch gekauft.
 
 | # | Risiko | Item | Chatcode | Kaufgebot | Stück | Verkaufspreis | Netto/Stück | ROI | Einsatz | Erw. Gewinn | Vol./Tag | Trend |
 |---:|:---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 🟡 mittel | Dire Intricate Gossamer Insignia | `[&AgFywQAA]` | 47s 72c | 35 | 68s 69c | 10s 67c | 22.4 % | 16g 70s 20c | 3g 73s 45c | 898 | ↗ +0.5 %/Tag |
-| 2 | 🟡 mittel | Shaman\'s Intricate Gossamer Insignia | `[&AgF0tgAA]` | 48s 41c | 32 | 66s 98c | 8s 52c | 17.6 % | 15g 49s 12c | 2g 72s 64c | 816 | ↗ +0.6 %/Tag |
-| 3 | 🟢 gering | Cultivated Cilantro Leaf | `[&AgFDZgEA]` | 17s 49c | 43 | 24s 87c | 3s 65c | 20.9 % | 7g 52s 7c | 1g 56s 95c | 1093 | ↗ +0.8 %/Tag |
-| 4 | 🟡 mittel | Superior Sigil of Force | `[&AgEnYAAA]` | 67s 82c | 17 | 90s 91c | 9s 45c | 13.9 % | 11g 52s 94c | 1g 60s 65c | 425 | ↗ +0.3 %/Tag |
-| 5 | 🔴 erhöht | Mystic Aspect | `[&AgERXAEA]` | 1g 54s 9c | 12 | 2g 7s 60c | 22s 37c | 14.5 % | 18g 49s 8c | 2g 68s 44c | 475 | ↘ -1.2 %/Tag |
-| 6 | 🟡 mittel | Cured Hardened Leather Square | `[&AgEZTQAA]` | 4s 24c | 211 | 5s 66c | 57c | 13.4 % | 8g 94s 64c | 1g 20s 27c | 5299 | ↗ +1.3 %/Tag |
-| 7 | 🟡 mittel | Passion Flower | `[&AgETlAAA]` | 26s 61c | 30 | 37s 80c | 5s 52c | 20.7 % | 7g 98s 30c | 1g 65s 60c | 750 | ↗ +0.4 %/Tag |
-| 8 | 🟡 mittel | Rare Rift Motivation | `[&AgFNigEA]` | 2g 76s 31c | 4 | 3g 59s 69c | 29s 43c | 10.7 % | 11g 5s 24c | 1g 17s 72c | 118 | ↗ +0.3 %/Tag |
-| 9 | 🟢 gering | Super Loot Bag | `[&AgG+fgEA]` | 90s 58c | 8 | 1g 24s 40c | 15s 16c | 16.7 % | 7g 24s 64c | 1g 21s 28c | 217 | ↘ -0.2 %/Tag |
-| 10 | 🟡 mittel | Maguuma Lily | `[&AgEtFQEA]` | 61s 76c | 8 | 85s 0c | 10s 49c | 17.0 % | 4g 94s 8c | 83s 92c | 221 | ↗ +0.3 %/Tag |
+| 1 | 🟡 mittel | Bowl of Sweet and Spicy Butternut Squash Soup | `[&AgFhogAA]` | 27s 99c | 58 | 39s 1c | 5s 17c | 18.5 % | 16g 23s 42c | 2g 99s 86c | 1466 | ↗ +0.6 %/Tag |
+| 2 | 🟡 mittel | Dire Intricate Gossamer Insignia | `[&AgFywQAA]` | 47s 79c | 32 | 65s 78c | 8s 12c | 17.0 % | 15g 29s 28c | 2g 59s 84c | 816 | ↗ +0.7 %/Tag |
+| 3 | 🟡 mittel | Superior Sigil of Force | `[&AgEnYAAA]` | 68s 15c | 19 | 90s 91c | 9s 12c | 13.4 % | 12g 94s 85c | 1g 73s 28c | 489 | ↗ +0.5 %/Tag |
+| 4 | 🟡 mittel | Cured Hardened Leather Square | `[&AgEZTQAA]` | 4s 34c | 210 | 5s 84c | 63c | 14.5 % | 9g 11s 40c | 1g 32s 30c | 5267 | ↗ +1.5 %/Tag |
+| 5 | 🔴 erhöht | Mystic Aspect | `[&AgERXAEA]` | 1g 54s 18c | 12 | 2g 7s 47c | 22s 17c | 14.4 % | 18g 50s 16c | 2g 66s 4c | 481 | ↘ -1.3 %/Tag |
+| 6 | 🟡 mittel | Jorbreaker | `[&AgE4qQAA]` | 4g 47s 72c | 3 | 5g 88s 46c | 52s 47c | 11.7 % | 13g 43s 16c | 1g 57s 41c | 98 | ↗ +0.4 %/Tag |
+| 7 | 🟡 mittel | Super Loot Bag | `[&AgG+fgEA]` | 90s 58c | 9 | 1g 24s 39c | 15s 15c | 16.7 % | 8g 15s 22c | 1g 36s 35c | 229 | ↘ -0.8 %/Tag |
+| 8 | 🟡 mittel | Gossamer Patch | `[&AgFGKwEA]` | 13s 66c | 47 | 18s 67c | 2s 21c | 16.2 % | 6g 42s 2c | 1g 3s 87c | 1193 | ↗ +0.5 %/Tag |
+| 9 | 🟡 mittel | \+8 Agony Infusion | `[&AgEXwQAA]` | 2g 5s 65c | 4 | 2g 75s 91c | 28s 87c | 14.0 % | 8g 22s 60c | 1g 15s 48c | 121 | ↗ +0.3 %/Tag |
+| 10 | 🟡 mittel | Maguuma Lily | `[&AgEtFQEA]` | 61s 79c | 9 | 84s 93c | 10s 40c | 16.8 % | 5g 56s 11c | 93s 60c | 227 | ↗ +0.2 %/Tag |
 
-**Summe:** Einsatz 109g 90s 31c · erwarteter Gewinn 18g 40s 92c (nach 15 % Gebühren)
+**Summe:** Einsatz 113g 88s 22c · erwarteter Gewinn 17g 38s 3c (nach 15 % Gebühren)
 
 <details><summary>Lauf-Statistik</summary>
 
 - Modus: Historie
 - Universum (stündlich gespeichert): 811 Items
-- Snapshots im Fenster: 345, Items mit Historie: 918
+- Snapshots im Fenster: 345, Items mit Historie: 917
 - Preise geladen: 28029 (verworfen: 0)
-- Kandidaten im Pool (nach Markt- und Historienfiltern): 111
+- Kandidaten im Pool (nach Markt- und Historienfiltern): 110
 - Item-Datensätze verworfen: 0
 - Fehlgeschlagene API-Blöcke: 0
 
